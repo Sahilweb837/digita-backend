@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "kashi-vishwanath",
+    "name": "Kashi Vishwanath Temple",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "deity": "Lord Shiva (Jyotirlinga)",
+    "category": "Jyotirlinga",
+    "darshan_timings": "03:00 AM – 11:00 PM",
+    "aarti_timings": "Mangala 03:00 AM · Bhog 11:15 AM · Sandhya 07:00 PM · Shayan 10:30 PM",
+    "latitude": 25.3109,
+    "longitude": 83.0107,
+    "rating": 4.9,
+    "architecture": "Nagara style with gold-plated spire",
+    "history": "One of the twelve sacred Jyotirlingas situated on the western bank of the holy Ganga. Revered for millennia as a luminous center of liberation and Vedic learning.",
+    "highlights": [
+      "Sacred Ganga Aarti nearby",
+      "Golden spire donated by Maharaja Ranjit Singh",
+      "Direct Kashi Vishwanath Corridor"
+    ],
+    "image_url": "/storage/temples/kashi-vishwanath.jpg"
+  },
+  {
+    "slug": "kedarnath",
+    "name": "Kedarnath Temple",
+    "city": "Rudraprayag",
+    "state": "Uttarakhand",
+    "deity": "Lord Shiva (Jyotirlinga)",
+    "category": "Jyotirlinga",
+    "darshan_timings": "04:00 AM – 09:00 PM (Seasonal: Apr–Nov)",
+    "aarti_timings": "Maha Abhishek 04:00 AM · Shayan 08:30 PM",
+    "latitude": 30.7352,
+    "longitude": 79.0669,
+    "rating": 4.9,
+    "architecture": "Ancient Himalayan stone masonry",
+    "history": "Nestled at 3,583 meters in the Garhwal Himalayas along the Mandakini river, Kedarnath is one of the highest Jyotirlingas and a vital Char Dham pilgrimage.",
+    "highlights": [
+      "Majestic snow-clad Kedarnath peak backdrop",
+      "Part of Panch Kedar & Char Dham",
+      "Serene alpine trekking route"
+    ],
+    "image_url": "/storage/temples/kedarnath.jpg"
+  },
+  {
+    "slug": "meenakshi-amman",
+    "name": "Meenakshi Amman Temple",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "deity": "Goddess Meenakshi & Sundareswarar",
+    "category": "Shakti",
+    "darshan_timings": "05:00 AM – 12:30 PM, 04:00 PM – 09:30 PM",
+    "aarti_timings": "Thiruvanandal 05:15 AM · Palliarai 09:00 PM",
+    "latitude": 9.9195,
+    "longitude": 78.1193,
+    "rating": 4.9,
+    "architecture": "Dravidian style with 14 sculpted gopurams",
+    "history": "A dazzling historic temple on the banks of the Vaigai River featuring thousands of vivid stone sculptures and the celebrated Hall of a Thousand Pillars.",
+    "highlights": [
+      "Iconic colorful gopurams",
+      "Golden Lotus Tank (Potramarai Kulam)",
+      "Musical pillars carved from stone"
+    ],
+    "image_url": "/storage/temples/meenakshi-amman.jpg"
+  },
+  {
+    "slug": "somnath",
+    "name": "Somnath Temple",
+    "city": "Gir Somnath",
+    "state": "Gujarat",
+    "deity": "Lord Shiva (First Jyotirlinga)",
+    "category": "Jyotirlinga",
+    "darshan_timings": "06:00 AM – 09:30 PM",
+    "aarti_timings": "Morning 07:00 AM · Noon 12:00 PM · Evening 07:00 PM",
+    "latitude": 20.888,
+    "longitude": 70.4012,
+    "rating": 4.8,
+    "architecture": "Chalukya (Chaulukya) coastal stone style",
+    "history": "Standing proudly along the Arabian Sea, Somnath is revered as the first among the twelve sacred Jyotirlingas—a symbol of eternal resilience and faith.",
+    "highlights": [
+      "Unobstructed ocean horizon view",
+      "Evening Sound & Light show",
+      "Baan Stambh pointing south"
+    ],
+    "image_url": "/storage/temples/somnath.jpg"
+  },
+  {
+    "slug": "akshardham-delhi",
+    "name": "Akshardham Temple",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "deity": "Bhagwan Swaminarayan",
+    "category": "Swaminarayan",
+    "darshan_timings": "09:30 AM – 06:30 PM (Closed Mon)",
+    "aarti_timings": "Morning 06:00 AM · Evening 07:00 PM",
+    "latitude": 28.6127,
+    "longitude": 77.2773,
+    "rating": 4.8,
+    "architecture": "Intricately hand-carved pink sandstone & white marble",
+    "history": "Showcases millennia of traditional Indian art, architecture, spirituality, and harmony along the banks of the Yamuna River.",
+    "highlights": [
+      "Water show at dusk",
+      "Yagnapurush Kund stepwell",
+      "Lush tranquil gardens"
+    ],
+    "image_url": "/storage/temples/akshardham.jpg"
+  },
+  {
+    "slug": "ram-janmabhoomi",
+    "name": "Shri Ram Janmabhoomi Mandir",
+    "city": "Ayodhya",
+    "state": "Uttar Pradesh",
+    "deity": "Lord Ram Lalla",
+    "category": "Vaishnava",
+    "darshan_timings": "07:00 AM – 09:00 PM",
+    "aarti_timings": "Shringar 06:30 AM · Bhog 12:00 PM · Sandhya 07:30 PM",
+    "latitude": 26.7956,
+    "longitude": 82.1944,
+    "rating": 5.0,
+    "architecture": "Grand Nagara style in Bansi Paharpur pink sandstone",
+    "history": "Built at the sacred birthplace of Lord Rama in Ayodhya, uniting classical Vedic craftsmanship with zero-steel stone interlocking architecture.",
+    "highlights": [
+      "Ram Lalla sanctum darshan",
+      "Sacred Saryu River ghats nearby",
+      "Intricate carved pillars & mandapas"
+    ],
+    "image_url": "/storage/temples/ram-mandir.jpg"
+  },
+  {
+    "slug": "tirupati-balaji",
+    "name": "Sri Venkateswara Temple (Tirupati)",
+    "city": "Tirumala",
+    "state": "Andhra Pradesh",
+    "deity": "Lord Venkateswara (Vishnu)",
+    "category": "Vaishnava",
+    "darshan_timings": "02:30 AM – 01:30 AM (varies by seva)",
+    "aarti_timings": "Suprabhatam 03:00 AM · Ekanta Seva 01:00 AM",
+    "latitude": 13.6833,
+    "longitude": 79.3472,
+    "rating": 4.9,
+    "architecture": "South Indian Dravidian hill architecture with Ananda Nilayam gold dome",
+    "history": "Perched atop the seven sacred hills of Tirumala, Tirupati Balaji is among the world's most visited pilgrimage shrines, revered as Kaliyuga Vaikuntham.",
+    "highlights": [
+      "Seven scenic Seshachalam hills",
+      "Famous Tirupati Laddu prasadam",
+      "Ancient Pallava & Vijayanagara inscriptions"
+    ],
+    "image_url": "/storage/temples/tirupati.jpg"
+  },
+  {
+    "slug": "mahakaleshwar-ujjain",
+    "name": "Mahakaleshwar Jyotirlinga",
+    "city": "Ujjain",
+    "state": "Madhya Pradesh",
+    "deity": "Lord Shiva (Mahakal)",
+    "category": "Jyotirlinga",
+    "darshan_timings": "04:00 AM – 11:00 PM",
+    "aarti_timings": "Bhasma Aarti 04:00 AM · Sandhya 07:00 PM · Shayan 10:30 PM",
+    "latitude": 23.1828,
+    "longitude": 75.7682,
+    "rating": 4.9,
+    "architecture": "Bhumija, Chalukya & Maratha architectural blend",
+    "history": "The only south-facing (Dakshinamurti) Jyotirlinga in India, situated along the sacred Shipra River in ancient Ujjain, famous for its divine dawn Bhasma Aarti.",
+    "highlights": [
+      "Iconic dawn Bhasma Aarti",
+      "Dakshinamurti swayambhu lingam",
+      "Mahakal Lok grand corridor"
+    ],
+    "image_url": "/storage/temples/mahakaleshwar.jpg"
+  }
+]
